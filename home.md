@@ -376,7 +376,7 @@ Frieden bedeutet das Fehlen von Konflikten, Gewalt und Instabilität in einer Ge
 ## Equal rights and justice (Gleichheit und Gerechtigkeit)
 **Beschreibung**
 
-Gleichheit und Gerechtigkeit sichern den gleichen Zugang zu Rechten, Ressourcen und Chancen für alle Menschen, unabhängig von Herkunft, Geschlecht oder sozialem Status. Schädigungen entstehen durch Diskriminierung, Korruption oder systematische Benachteiligung. Ungleichheit verstärkt soziale Spannungen und verhindert gesellschaftlichen Fortschritt. Rechtsstaatlichkeit und Antidiskriminierungsgesetze fördern Fairness und soziale Stabilität.
+Gleichheit und Gerechtigkeit sichern den gleichen Zugang zu Rechten für alle Menschen, unabhängig von Herkunft, Geschlecht oder sozialem Status. Schädigungen entstehen durch Diskriminierung, Korruption oder systematische Benachteiligung. Ungleichheit verstärkt soziale Spannungen und verhindert gesellschaftlichen Fortschritt. Rechtsstaatlichkeit und Antidiskriminierungsgesetze fördern Fairness und soziale Stabilität.
 * **Einheit:** Gini-Koeffizient (Ungleichheit), Anteil der Menschen mit Zugang zu Justiz (%)
 * **Nachhaltigkeitsdimension:** Sozial
 * **Objekt:** Zielgröße
@@ -436,7 +436,7 @@ Zugang zu sicheren, bezahlbaren und nachhaltigen Transportmöglichkeiten ist ent
 ## Social equality (Soziale Gleichheit)
 **Beschreibung**
 
-Soziale Gleichheit bedeutet die faire Verteilung von Ressourcen, Rechten und Chancen innerhalb einer Gesellschaft. Schädigungen entstehen durch systematische Benachteiligung, Einkommensunterschiede oder mangelnde soziale Sicherungssysteme. Ungleichheit verstärkt soziale Spannungen und verringert die gesellschaftliche Kohäsion. Politiken, die soziale Gleichheit fördern, stärken den sozialen Frieden und die Entwicklung.
+Soziale Gleichheit bedeutet die faire Verteilung von Ressourcen und Chancen innerhalb einer Gesellschaft. Schädigungen entstehen durch systematische Benachteiligung, Einkommensunterschiede oder mangelnde soziale Sicherungssysteme. Ungleichheit verstärkt soziale Spannungen und verringert die gesellschaftliche Kohäsion. Politiken, die soziale Gleichheit fördern, stärken den sozialen Frieden und die Entwicklung.
 * **Einheit:** Gini-Koeffizient, Armutsquote (%)
 * **Nachhaltigkeitsdimension:** Sozial
 * **Objekt:** Zielgröße
